@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    z-index: -1;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    width: 420px;          /* was 360px */
+    max-width: 90%;        /* keeps it responsive */
+    padding: 30px;         /* slightly more breathing space */
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    color: white;
+    text-align: center;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* centers everything */
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+input, select {
+    width: 90%;            /* instead of 100% */
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    text-align: center;    /* centers text inside */
+}
+
+/* Button */
+.btn {
+    width: 90%;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    background: white;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px auto 0 auto;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.result-box {
+    margin: 25px 0;      /* space above & below */
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* LOW RISK */
+.low-box {
+    background: linear-gradient(135deg, #00c853, #69f0ae);
+    color: white;
+}
+
+/* MEDIUM RISK */
+.medium-box {
+    background: linear-gradient(135deg, #ffb300, #ffd54f);
+    color: black;
+}
+
+/* HIGH RISK */
+.high-box {
+    background: linear-gradient(135deg, #d50000, #ff5252);
+    color: white;
+}
+
+/* Hover effect */
+.result-box:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* Chart */
+.chart-card {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply animation */
+.result-box {
+    animation: fadeInUp 0.6s ease-in-out;
+}
+.ai-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    color: white;
+    font-size: 14px;
+    line-height: 1.5;
+    animation: fadeInUp 0.8s ease-in-out;
+}
